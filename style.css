@@ -1,0 +1,20 @@
+h1,h2,p{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(124, 161, 228);
+    padding: 1px;
+}
+
+body{
+    background-image: url("../assets/img/1000_F_522861505_hSJ9aDFcMcOZrnGhjESenFAwIBSVPKAW.jpg");
+    background-size: cover;
+}
+img{
+    display: block;
+    margin: auto;
+    height: 250px;
+}
+button{
+    cursor:pointer;
+    background-color: rgb(255, 255, 255);
+}
